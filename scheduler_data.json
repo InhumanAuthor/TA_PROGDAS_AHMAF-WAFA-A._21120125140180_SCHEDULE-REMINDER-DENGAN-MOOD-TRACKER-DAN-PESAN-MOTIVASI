@@ -1,0 +1,51 @@
+{
+    "mood": "Stres",
+    "history": [
+        "[MOOD] Senang",
+        "[MOOD] Senang",
+        "[MOOD] Biasa",
+        "[MOOD] Sedih",
+        "[MOOD] Stres",
+        "[MOOD] Sedih",
+        "[MOOD] Biasa",
+        "[MOOD] Senang",
+        "[MOOD] Biasa",
+        "[MOOD] Sedih",
+        "[MOOD] Senang",
+        "[MOOD] Biasa",
+        "[MOOD] Sedih",
+        "[MOOD] Stres",
+        "[MOOD] Senang",
+        "[MOOD] Senang",
+        "[MOOD] Biasa",
+        "[MOOD] Sedih",
+        "[MOOD] Stres",
+        "[MOOD] Senang",
+        "[MOOD] Biasa",
+        "[MOOD] Sedih",
+        "[MOOD] Biasa",
+        "[MOOD] Sedih",
+        "[MOOD] Stres",
+        "[MOOD] Biasa",
+        "[MOOD] Senang",
+        "[MOOD] Senang",
+        "[MOOD] Biasa",
+        "[MOOD] Sedih",
+        "[MOOD] Stres"
+    ],
+    "sound_path": "C:/Users/Ahmad Wafa/Downloads/On Repeat_SpotifyDown_com/2 days into college.mp3",
+    "tasks": [
+        {
+            "judul": "asdasdasd",
+            "tgl": "2025-12-04",
+            "jam": "13:46",
+            "status": "Done"
+        },
+        {
+            "judul": "TA",
+            "tgl": "2025-12-04",
+            "jam": "14:49",
+            "status": "Done"
+        }
+    ]
+}
